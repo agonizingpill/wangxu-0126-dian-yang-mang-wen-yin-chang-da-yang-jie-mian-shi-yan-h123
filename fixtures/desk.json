@@ -1,0 +1,35 @@
+{
+  "campaigns": {
+    "ref": "braille-1",
+    "client": "纸墨所",
+    "quota": 160
+  },
+  "variants": {
+    "ref": "v-a",
+    "campaign_key": "braille-1",
+    "label": "凸点提示",
+    "active": true,
+    "campaigns": "braille-1"
+  },
+  "allocations": {
+    "ref": "bucket-a",
+    "variant_key": "v-a",
+    "percent": 50,
+    "exclusive": true,
+    "variants": "v-a"
+  },
+  "exposures": {
+    "ref": "show-1",
+    "allocation_key": "bucket-a",
+    "actor": "a-17",
+    "converted": true,
+    "allocations": "bucket-a"
+  },
+  "fuses": {
+    "ref": "fuse-1",
+    "exposure_key": "show-1",
+    "failures": 1,
+    "threshold": 5,
+    "exposures": "show-1"
+  }
+}
